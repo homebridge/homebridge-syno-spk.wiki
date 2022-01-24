@@ -16,4 +16,4 @@ opkg install make gcc
 
 ## Complete
 
-You should now be able to install plugins that require native modules.
+Restart the Homebridge package from Package Centre. You should now be able to install plugins that need to compile native modules.
