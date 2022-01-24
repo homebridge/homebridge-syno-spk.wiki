@@ -1,0 +1,19 @@
+Some plugins require native modules to be compiled during installation. To enable this on DSM 7 you will need to install the Entware toolchain and a few packages.
+
+## Step 1: Install Entware
+
+SSH to your NAS, `sudo su` to root and follow the instructions here:
+
+https://github.com/Entware/Entware/wiki/Install-on-Synology-NAS
+
+## Step 2: Install Make and GCC
+
+SSH to your NAS, `sudo su` to root and run the following command:
+
+```
+opkg install make gcc
+```
+
+## Complete
+
+You should now be able to install plugins that require native modules.
