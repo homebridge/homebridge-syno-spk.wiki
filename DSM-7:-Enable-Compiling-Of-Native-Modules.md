@@ -11,7 +11,7 @@ https://github.com/Entware/Entware/wiki/Install-on-Synology-NAS
 SSH to your NAS, `sudo su` to root and run the following command:
 
 ```
-opkg install make gcc
+opkg install make gcc python3 python3-dev
 ```
 
 ## Complete
