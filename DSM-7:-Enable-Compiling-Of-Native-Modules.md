@@ -6,7 +6,7 @@ SSH to your NAS, `sudo su` to root and follow the instructions here:
 
 https://github.com/Entware/Entware/wiki/Install-on-Synology-NAS
 
-## Step 2: Install Make and GCC
+## Step 2: Install Build Tools
 
 SSH to your NAS, `sudo su` to root and run the following command:
 
