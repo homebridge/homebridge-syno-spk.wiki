@@ -10,3 +10,4 @@ To resolve this issue, SSH to your NAS, and run:
 sudo hb-service install-libatomic-lib
 ```
 
+Then restart the Homebridge via Package Center.
