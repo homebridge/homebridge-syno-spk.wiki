@@ -14,6 +14,12 @@ After installing Entware and rebooting your NAS, SSH to your NAS again, `sudo su
 opkg install make gcc python3 python3-dev
 ```
 
+## Step 3: Install Optional Bluetooth libraries:
+
+```
+opkg install bluez-daemon bluez-libs bluez-utils bluez-utils-extra libudev-zero
+```
+
 ## Complete
 
 Restart the Homebridge package from Package Centre. You should now be able to install plugins that need to compile native modules.
