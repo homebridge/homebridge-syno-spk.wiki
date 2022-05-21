@@ -16,7 +16,7 @@ opkg install make gcc python3 python3-dev
 
 ## Step 3: Install Optional Bluetooth Tools
 
-If your plugin does things with Bluetooth, you may need to install these tools:
+If your plugin does things with Bluetooth, you may need to install these tools. Using Bluetooth with Homebridge plugins when running on a Synology NAS has not been tested and may not work properly.
 
 ```
 opkg install bluez-daemon bluez-libs bluez-utils bluez-utils-extra libudev-zero
