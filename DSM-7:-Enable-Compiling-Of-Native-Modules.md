@@ -14,7 +14,7 @@ After installing Entware and rebooting your NAS, SSH to your NAS again, `sudo su
 opkg install make gcc python3 python3-dev
 ```
 
-## Step 3: Install Optional Bluetooth libraries:
+## Step 3: Install Optional Bluetooth Tools
 
 ```
 opkg install bluez-daemon bluez-libs bluez-utils bluez-utils-extra libudev-zero
