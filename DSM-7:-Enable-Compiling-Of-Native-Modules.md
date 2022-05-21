@@ -8,7 +8,7 @@ https://github.com/Entware/Entware/wiki/Install-on-Synology-NAS
 
 ## Step 2: Install Build Tools
 
-SSH to your NAS, `sudo su` to root and run the following command:
+After installing Entware and rebooting your NAS, SSH to your NAS again, `sudo su` to root and run the following command:
 
 ```
 opkg install make gcc python3 python3-dev
