@@ -6,7 +6,7 @@ This package runs Homebridge and the Homebridge UI directly on your Synology NAS
 
 * [Install Homebridge on Synology DSM](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Synology-DSM) — the full install guide, with the list of supported models
 
-You need **DSM 7.2 or newer**. The package uses Synology's **Node.js v22** package, and Package Center only offers Node.js v22 on DSM 7.2 and newer. DSM installs it for you when you install Homebridge, if you do not have it already. Homebridge needs Node.js 22.12.0 or newer, and every Synology Node.js v22 release meets this.
+You need **DSM 7.2 or newer**. The package uses Synology's **Node.js v22** package, and Package Center only offers Node.js v22 on DSM 7.2 and newer. DSM installs it for you when you install Homebridge, if you do not have it already. Homebridge v2.6.0 and later need Node.js 22.20.0 or newer. Some older releases of Synology's package (22.13.1 and 22.19.0) do not meet this, so update **Node.js v22** in Package Center before you update Homebridge.
 
 ## Updating
 
